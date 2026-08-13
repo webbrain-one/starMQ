@@ -1,3 +1,5 @@
+
+
 # StarMQ1.0
 
 ## 介绍
@@ -29,6 +31,7 @@
 
 - 默认账号密码为`admin` `123456`
 - 项目运行目录选择 `public`
+- 请确保服务器对 `runtime` 和 `public/storage` 目录有写入权限
 - 伪静态设置为`ThinkPHP`
 
 ```
